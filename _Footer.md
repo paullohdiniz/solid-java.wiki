@@ -1,0 +1,1 @@
+[[Acessado em: Set. 2019] https://dzone.com/articles/solid-is-oop-for-dummies](https://dzone.com/articles/solid-is-oop-for-dummies)
