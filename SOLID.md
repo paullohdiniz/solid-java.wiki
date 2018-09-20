@@ -6,4 +6,6 @@ Neste artigo, vou descrever cada significado e demostrar exemplo da minha vivên
 
 1. O "S" refere-se ao _Princípio de Responsabilidade Única_, que, de acordo com Robert Martin, significa que "uma classe deve ter apenas um motivo para mudar".
 
-Quando li pela primeira vez essa afirmação, ela não fazia sentido até entender a fundo o que ele quis dizer.
+Quando li pela primeira vez essa afirmação, não entendi à fundo o que ele quis dizer. A ideia é, quanto mais motivos para mudar uma classe, significa que ela poderá ter mais de um propósito. 
+
+2. O "O" refere-se ao _Princípio de Aberto e Fechado_,  que declara que as entidades de código devem estar abertas para extensão, mas fechadas para modificação.
